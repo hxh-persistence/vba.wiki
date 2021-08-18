@@ -1,2 +1,2 @@
-Welcome to the vba wiki!
+Welcome to the vba wiki!  
 *いろいろなもの*
